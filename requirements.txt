@@ -1,0 +1,15 @@
+# Core dependencies
+vllm>=0.6.3
+transformers>=4.51.0
+datasets>=2.20.0
+torch>=2.4.0
+
+# AlpacaEval
+alpaca-eval
+openai
+
+# LM Evaluation Harness (install separately, see README)
+# pip install lm-eval
+
+# Testing
+pytest>=7.0
